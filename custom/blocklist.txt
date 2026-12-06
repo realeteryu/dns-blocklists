@@ -1,2 +1,6 @@
 # Domeny z tej listy zostaną dodane do blocklist.txt.
 # example.com
+
+mqtt-mini.facebook.com
+connect.facebook.net
+connect.facebook.com
