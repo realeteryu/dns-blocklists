@@ -4,3 +4,5 @@
 mqtt-mini.facebook.com
 connect.facebook.net
 connect.facebook.com
+edge-mqtt.facebook.com
+mqtt.c10r.facebook.com
