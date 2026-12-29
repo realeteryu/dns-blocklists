@@ -1,8 +1,12 @@
 # Domeny z tej listy zostaną dodane do blocklist.txt.
 # example.com
 
+# Facebook / Messenger
 mqtt-mini.facebook.com
 connect.facebook.net
 connect.facebook.com
 edge-mqtt.facebook.com
 mqtt.c10r.facebook.com
+
+# Ad redirector
+livexploreu.ink
