@@ -10,3 +10,5 @@ mqtt.c10r.facebook.com
 
 # Ad redirector
 livexploreu.ink
+comvid.website
+jularrelanatiel.com
