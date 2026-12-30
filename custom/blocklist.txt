@@ -8,7 +8,7 @@ connect.facebook.com
 edge-mqtt.facebook.com
 mqtt.c10r.facebook.com
 
-# Ad redirector
+# Przekierowania reklamowe
 livexploreu.ink
 comvid.website
 jularrelanatiel.com
